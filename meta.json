@@ -1,0 +1,57 @@
+{
+  "app": "ShareChat - Videos & Status",
+  "app_store_id": "1440640105",
+  "liveUrl": "https://eddieatadapty.github.io/sharechat-flow-rebuild/",
+  "flows": [
+    {
+      "channel": "Meta",
+      "ad": "Watch the complete short drama for just ₹1",
+      "headline": "Your drama is waiting. Episode 1 is free, in the language of your ad.",
+      "paywall_opens_on": "Episode 2, after Episode 1 plays free",
+      "note": "asks “What else do you binge?” (love stories, revenge, family drama, billionaire stories); trial timeline: Today ₹1, Tomorrow ₹699 for 3 months"
+    },
+    {
+      "channel": "Meta",
+      "ad": "रोमांटिक स्टेटस अपने नाम और फोटो के साथ शेयर करें।",
+      "headline": "Your name on a status. The first one is free.",
+      "paywall_opens_on": "the status they just made, with Magic Share first",
+      "note": "asks which status (romantic, devotional, birthday, good morning) and their name"
+    },
+    {
+      "channel": "Meta",
+      "ad": "Watch funny and viral videos on ShareChat",
+      "headline": "The funny video from your ad is next.",
+      "paywall_opens_on": "No Ads, after the ad's video and an ad break",
+      "note": "proof first: 4.3 stars from 153K ratings on the Indian App Store and two App Store reviews above the price"
+    }
+  ],
+  "prices": {
+    "trial": "₹1 for 1 day",
+    "plan": "₹699 for 3 months",
+    "source": "SC+ trial page, sharechat.com/trial?screenType=episodic, 14 December 2026; the Indian App Store In-App Purchases list shows coin packs only"
+  },
+  "today": {
+    "text": "every install picks a language, then meets the same feed; the SC+ trial page the drama ads open asks ₹1 before anything is watched, and ₹699 for 3 months follows after one day",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "What else do you binge?",
+    "Which status today?",
+    "What else makes you laugh and share?"
+  ],
+  "paywall": {
+    "headline": "Episode 2 is ready. Watch the full series.",
+    "uses_answers": true
+  },
+  "rebuild": "each Meta promise opens its own first launch: the ad's language already picked, one question, the thing from the ad free before any price, ₹699 said as plainly as ₹1, and a free tier with ads for people who close",
+  "languages": ["en", "hi"],
+  "ideas": [
+    {"n": 1, "title": "The thing from the ad, before any price", "screen": "First win", "outcome": "trial starts +10–20%"},
+    {"n": 2, "title": "Keep the ad’s language and promise", "screen": "Arrive", "outcome": "trial starts +5–10%"},
+    {"n": 3, "title": "Say ₹699 as plainly as ₹1", "screen": "Paywall", "outcome": "paid after the ₹1 day +5–10%"},
+    {"n": 4, "title": "Your App Store stars where people decide", "screen": "Paywall", "outcome": "trial starts +3–8%"},
+    {"n": 5, "title": "A free way to stay for people who close", "screen": "If they close", "outcome": "trial starts, later +3–8%"}
+  ],
+  "outcome": {"trial_starts": "+10–20%", "paid_after_trial_day": "+5–10%"},
+  "gap": "Not in ScreensDesign and no recorded iPhone flow; the iOS In-App Purchases list shows coins only, no SC+; every Meta ad links to Google Play or sharechat.com; no Apple Ads. Needed: an iPhone recording of first launch through the SC+ paywall."
+}
